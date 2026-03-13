@@ -1,0 +1,15 @@
+---
+import MainLayouts from "../layouts/MainLayouts.astro";
+const nombre = "Jorge Coto"
+const Fecha = new Date();
+---
+ <MainLayouts title="Página Principal">
+   <h1>{ nombre }</h1>
+ 
+  <p> Momento actual: { Fecha.toLocaleDateString() }</p>
+  <p id="tiempo-actual">Tiempo actual: </p>
+<script>
+const tiempo = document.querySelector('#tiempo-actual') as HTMLParagraphElement;
+tiempo.innerText = `Tiempo actual: ${ new Date().toLocaleTimeString()}`;
+</script>
+</MainLayouts>

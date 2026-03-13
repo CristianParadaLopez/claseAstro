@@ -1,0 +1,19 @@
+---
+import CustomTitle from "../components/CustomTitle.astro"
+import MainLayouts from "../layouts/MainLayouts.astro"
+const nombre = "Acerca de"
+---
+<MainLayouts title="Página Acerca de">
+  <h1>{ nombre }</h1>
+
+
+  <CustomTitle title="Custom"></CustomTitle>
+  <h1> Otro nombre</h1>
+</MainLayouts>
+
+ <style is:inline>
+    h1 {
+      color: red
+    }
+ </style>
+
